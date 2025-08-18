@@ -7,3 +7,5 @@ Finally, 28 articles were selected based on quality criteria. The study reveals 
 remains widely adopted and used despite its high computational cost. However, there has been
 a recent trend towards using Complementary, Mahony, and Madgwick filters, which offer lower
 complexity and greater efficiency.
+
+Check the full version of paper <a href='./Human_Gait_Analysis.pdf'>here</a>
